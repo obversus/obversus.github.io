@@ -3,7 +3,7 @@
   "kdf": "PBKDF2-SHA-256",
   "iterations": 600000,
   "cipher": "AES-256-GCM",
-  "salt": "5SwQjXiq78bGE4yhUDpKqA==",
-  "iv": "L+Yd5zB25ndCbzNM",
-  "wrappedKey": "fneCBis/JYd5zXI7RZMcdwAmfdl6H0op9ffWCK3ro4gQ8X/ke0LIWPhxgErC7Vip"
+  "salt": "Zx0qh+AWn8DAzG2dtRVN6A==",
+  "iv": "N9Rbj45lWwygPvQX",
+  "wrappedKey": "2GY2cCpAybJp5pFqjJEnBRS2XccXoyvq1tWpT7CFzjlwaOVAA7CzHshUC/p9YrhP"
 }
