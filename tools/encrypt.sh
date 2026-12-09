@@ -1,0 +1,1 @@
+node tools/encrypt-gallery.mjs encrypt --input ./images-to-encrypt --output ./vault

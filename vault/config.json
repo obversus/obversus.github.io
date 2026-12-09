@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "format": "PW01",
+  "cipher": "AES-256-GCM",
+  "kdf": "PBKDF2-SHA-256",
+  "fileCount": 904,
+  "photoDirectory": "photos",
+  "filePrefix": "img-",
+  "fileDigits": 5,
+  "fileExtension": ".jpg"
+}
